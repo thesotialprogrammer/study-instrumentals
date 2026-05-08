@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Instrumentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>study instrumentals</h1>
+            <p class="subtitle">find instrumental versions to focus better</p>
+        </header>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="search a song..." autofocus>
+            <button id="searchBtn">search</button>
+        </div>
+
+        <main>
+            <section class="results-panel">
+                <h2>results</h2>
+                <div id="results" class="results-list">
+                    <p class="empty-state">search for a song to find its instrumental</p>
+                </div>
+            </section>
+
+            <section class="queue-panel">
+                <h2>queue <span id="queueCount" class="badge">0</span></h2>
+                <div id="queue" class="queue-list">
+                    <p class="empty-state">add songs to build your study playlist</p>
+                </div>
+                <button id="clearQueueBtn" class="clear-btn">clear queue</button>
+            </section>
+        </main>
+
+        <footer class="player">
+            <div class="now-playing">
+                <div id="nowPlayingTitle">nothing playing</div>
+                <div id="nowPlayingArtist" class="muted"></div>
+            </div>
+            <audio id="audioPlayer" controls></audio>
+            <div class="player-controls">
+                <button id="prevBtn" disabled>prev</button>
+                <button id="nextBtn" disabled>next</button>
+            </div>
+        </footer>
+
+        <div id="loadingOverlay" class="loading hidden">loading...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
